@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Detail Terapi — Armiera Premium Spa</title>
+  <link rel="icon" href="assets/images/armiera-logo.jpg" type="image/jpeg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:wght@500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+
+  <!-- Header & Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-link">
+        <div class="brand-logo-wrap">
+          <img src="assets/images/armiera-logo.jpg" alt="Armiera Premium Spa Logo" />
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">ARMIERA</span>
+          <span class="brand-sub" data-i18n="brandSub">Premium Home Spa</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="mainNavLinks" aria-label="Main Navigation">
+        <a href="index.html#home" data-i18n="navHome">Beranda</a>
+        <a href="index.html#about" data-i18n="navAbout">Tentang Kami</a>
+        <a href="index.html#treatments" data-i18n="navTreatments">Pilihan Terapi</a>
+        <a href="#detail-contact" data-i18n="navContact">Kontak</a>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- Language Switcher: Indonesia & UK Flag -->
+        <div class="lang-switcher" role="group" aria-label="Language Switcher">
+          <button type="button" class="lang-btn active" data-lang-btn="id" aria-label="Bahasa Indonesia" aria-pressed="true">
+            <span class="flag-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 16" width="18" height="13">
+                <rect width="24" height="8" fill="#CE1126" />
+                <rect y="8" width="24" height="8" fill="#FFFFFF" />
+              </svg>
+            </span>
+            <span>ID</span>
+          </button>
+          <button type="button" class="lang-btn" data-lang-btn="en" aria-label="English" aria-pressed="false">
+            <span class="flag-icon" aria-hidden="true">
+              <svg viewBox="0 0 60 36" width="18" height="13">
+                <rect width="60" height="36" fill="#012169" />
+                <path d="M0,0 L60,36 M60,0 L0,36" stroke="#FFFFFF" stroke-width="6" />
+                <path d="M0,0 L60,36 M60,0 L0,36" stroke="#C8102E" stroke-width="3" />
+                <path d="M30,0 V36 M0,18 H60" stroke="#FFFFFF" stroke-width="10" />
+                <path d="M30,0 V36 M0,18 H60" stroke="#C8102E" stroke-width="6" />
+              </svg>
+            </span>
+            <span>EN</span>
+          </button>
+        </div>
+
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="treatmentDetailRoot">
+    <!-- Detail Hero -->
+    <section class="detail-hero">
+      <div class="container">
+        <a href="index.html#treatments" class="back-link">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+            <line x1="19" y1="12" x2="5" y2="12" />
+            <polyline points="12 19 5 12 12 5" />
+          </svg>
+          <span data-i18n="backToTreatments">Kembali ke Pilihan Terapi</span>
+        </a>
+
+        <div class="detail-hero-grid">
+          <div class="detail-image-frame">
+            <img id="detailImage" src="" alt="" />
+          </div>
+
+          <div>
+            <span class="section-eyebrow" data-i18n="treatmentsEyebrow">Kurasi Terapi Eksklusif</span>
+            <h1 class="detail-intro-title gold-text" id="detailTitle"></h1>
+            <p class="detail-lead" id="detailTagline"></p>
+            <div class="detail-highlights" id="detailTags"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Long Explanation & Concept Section -->
+    <section class="detail-narrative-section">
+      <div class="container narrative-grid">
+        <article class="narrative-card">
+          <h2 data-i18n="aboutTherapyHeading">Tentang Jenis Terapi Ini</h2>
+          <div id="detailExplanation"></div>
+        </article>
+
+        <article class="narrative-card">
+          <h2 data-i18n="conceptHeading">Konsep &amp; Filosofi Metode</h2>
+          <div id="detailConcept"></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Duration Options, Pricing & Per-Duration Booking Now Buttons -->
+    <section class="pricing-section">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="section-eyebrow" data-i18n="pricingEyebrow">Durasi &amp; Investasi Perawatan</span>
+          <h2 class="section-title" data-i18n="pricingTitle">Pilihan Durasi &amp; Harga</h2>
+          <div class="divider-ornament" aria-hidden="true"><span></span><i></i><span></span></div>
+          <p data-i18n="pricingSubtitle">
+            Setiap sesi dilaksanakan secara privat di tempat Anda dengan perlengkapan lengkap dan higienis dari Armiera.
+          </p>
+        </div>
+
+        <div class="pricing-grid" id="detailPricingGrid"></div>
+      </div>
+    </section>
+
+    <!-- Bottom Contact Us Section -->
+    <section class="detail-contact-section" id="detail-contact">
+      <div class="container">
+        <div class="detail-contact-box">
+          <span class="section-eyebrow" data-i18n="detailBottomEyebrow">Jadwalkan Sesi Anda</span>
+          <h2 data-i18n="detailBottomTitle">Ingin Memesan Perawatan Ini?</h2>
+          <p data-i18n="detailBottomDesc">
+            Hubungi tim concierge Armiera yang siaga 24 jam untuk mengatur jadwal kedatangan terapis ke lokasi Anda di Jabodetabek.
+          </p>
+          <a href="#" class="btn-outline-gold" data-wa-general target="_blank" rel="noopener noreferrer" data-i18n="contactUs">Contact Us</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Sticky Bottom-Left Contact Us -->
+  <a href="#" class="sticky-contact-btn" data-wa-general target="_blank" rel="noopener noreferrer" aria-label="Contact Us">
+    <span class="sticky-pulse" aria-hidden="true"></span>
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+      <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+    </svg>
+    <span data-i18n="contactUs">Contact Us</span>
+  </a>
+
+  <!-- Footer with Instagram, Facebook, and TikTok Links -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="assets/images/armiera-logo.jpg" alt="Armiera Premium Spa" />
+          <div>
+            <h3>ARMIERA PREMIUM SPA</h3>
+            <p data-i18n="footerDesc">Layanan pemanggilan spa &amp; terapis profesional hotel bintang lima, beroperasi 24 jam di seluruh Jabodetabek.</p>
+          </div>
+        </div>
+
+        <div class="footer-socials" aria-label="Social Media">
+          <a href="https://www.instagram.com/armiera_premiumspa/" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+            </svg>
+            <span>Instagram</span>
+          </a>
+
+          <a href="https://web.facebook.com/profile.php?id=61597081382951" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="Facebook">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M13.5 22v-8h2.7l.4-3h-3.1V9.1c0-.87.24-1.46 1.5-1.46h1.6V4.96c-.28-.04-1.23-.12-2.34-.12-2.31 0-3.89 1.41-3.89 4V11H7.7v3h2.67v8h3.13z"/>
+            </svg>
+            <span>Facebook</span>
+          </a>
+
+          <a href="https://www.tiktok.com/@armiera.premium.s" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="TikTok">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 0 0-.79-.05A6.34 6.34 0 0 0 3 15.28a6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V8.73a8.26 8.26 0 0 0 4.82 1.55V6.83c-.31 0-.62-.05-.91-.14z"/>
+            </svg>
+            <span>TikTok</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span data-i18n="footerRights">© 2026 Armiera Premium Spa. Seluruh hak cipta dilindungi.</span>
+        <span>Jakarta • Bogor • Depok • Tangerang • Bekasi (24H)</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
